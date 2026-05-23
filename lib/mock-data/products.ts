@@ -1,0 +1,28 @@
+import type { Product } from "@/types";
+
+export const products: Product[] = [
+  { id: "p1", name: "Jollof Rice", sku: "JR001", price: 1500, category: "Rice", categoryId: "rice", image: "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=400&q=80", stock: 50, unit: "plate", isActive: true },
+  { id: "p2", name: "Fried Rice & Chicken", sku: "FR001", price: 2500, category: "Rice", categoryId: "rice", image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&q=80", stock: 30, unit: "plate", isActive: true },
+  { id: "p3", name: "Egusi Soup", sku: "ES001", price: 1800, category: "Soups", categoryId: "soups", image: "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&q=80", stock: 20, unit: "bowl", isActive: true },
+  { id: "p4", name: "Chicken Burger", sku: "CB001", price: 2200, category: "Burgers", categoryId: "burgers", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80", stock: 25, unit: "pcs", isActive: true },
+  { id: "p5", name: "Beef Burger", sku: "BB001", price: 2800, category: "Burgers", categoryId: "burgers", image: "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&q=80", stock: 18, unit: "pcs", isActive: true },
+  { id: "p6", name: "Margherita Pizza", sku: "MP001", price: 3500, category: "Pizza", categoryId: "pizza", image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80", stock: 15, unit: "pcs", isActive: true },
+  { id: "p7", name: "Pepperoni Pizza", sku: "PP001", price: 4000, category: "Pizza", categoryId: "pizza", image: "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&q=80", stock: 12, unit: "pcs", isActive: true },
+  { id: "p8", name: "Caesar Salad", sku: "CS001", price: 1200, category: "Salads", categoryId: "salads", image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80", stock: 40, unit: "bowl", isActive: true },
+  { id: "p9", name: "Greek Salad", sku: "GS001", price: 1400, category: "Salads", categoryId: "salads", image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&q=80", stock: 35, unit: "bowl", isActive: true },
+  { id: "p10", name: "Coca Cola", sku: "CC001", price: 500, category: "Beverages", categoryId: "beverages", image: "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80", stock: 100, unit: "bottle", isActive: true },
+  { id: "p11", name: "Fresh Orange Juice", sku: "OJ001", price: 800, category: "Beverages", categoryId: "beverages", image: "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&q=80", stock: 60, unit: "glass", isActive: true },
+  { id: "p12", name: "Mango Smoothie", sku: "MS001", price: 1000, category: "Beverages", categoryId: "beverages", image: "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400&q=80", stock: 45, unit: "glass", isActive: true },
+  { id: "p13", name: "Chocolate Cake", sku: "CHC001", price: 1500, category: "Desserts", categoryId: "desserts", image: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80", stock: 20, unit: "slice", isActive: true },
+  { id: "p14", name: "Ice Cream Sundae", sku: "ICS001", price: 1200, category: "Desserts", categoryId: "desserts", image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&q=80", stock: 30, unit: "cup", isActive: true },
+  { id: "p15", name: "Grilled Chicken", sku: "GC001", price: 3000, category: "Rice", categoryId: "rice", image: "https://images.unsplash.com/photo-1598103442097-8b74394b95c3?w=400&q=80", stock: 22, unit: "plate", isActive: true },
+  { id: "p16", name: "Pepper Soup", sku: "PS001", price: 2000, category: "Soups", categoryId: "soups", image: "https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80", stock: 18, unit: "bowl", isActive: true },
+  { id: "p17", name: "Vegetable Pizza", sku: "VP001", price: 3200, category: "Pizza", categoryId: "pizza", image: "https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=400&q=80", stock: 10, unit: "pcs", isActive: true },
+  { id: "p18", name: "Sprite", sku: "SP001", price: 500, category: "Beverages", categoryId: "beverages", image: "https://images.unsplash.com/photo-1625772452859-1c03d884dcd7?w=400&q=80", stock: 90, unit: "bottle", isActive: true },
+  { id: "p19", name: "Onion Rings", sku: "OR001", price: 900, category: "Burgers", categoryId: "burgers", image: "https://images.unsplash.com/photo-1639024471283-03518883512d?w=400&q=80", stock: 50, unit: "pcs", isActive: true },
+  { id: "p20", name: "Fish & Chips", sku: "FC001", price: 2500, category: "Rice", categoryId: "rice", image: "https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=400&q=80", stock: 15, unit: "plate", isActive: true },
+  { id: "p21", name: "Cheesecake", sku: "CC002", price: 1600, category: "Desserts", categoryId: "desserts", image: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80", stock: 12, unit: "slice", isActive: true },
+  { id: "p22", name: "Strawberry Lemonade", sku: "SL001", price: 900, category: "Beverages", categoryId: "beverages", image: "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400&q=80", stock: 55, unit: "glass", isActive: true },
+  { id: "p23", name: "BBQ Chicken Pizza", sku: "BCP001", price: 4200, category: "Pizza", categoryId: "pizza", image: "https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=400&q=80", stock: 8, unit: "pcs", isActive: true },
+  { id: "p24", name: "Veggie Burger", sku: "VB001", price: 1800, category: "Burgers", categoryId: "burgers", image: "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=400&q=80", stock: 3, unit: "pcs", isActive: true },
+];

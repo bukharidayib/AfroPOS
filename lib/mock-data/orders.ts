@@ -1,0 +1,14 @@
+import type { Order } from "@/types";
+
+export const orders: Order[] = [
+  { id: "o1", orderNumber: "#10234", items: [], subtotal: 5500, tax: 412, discount: 0, total: 5912, paymentMethod: "Cash", paymentStatus: "paid", status: "completed", orderType: "Dine In", customerName: "Amara Okafor", tableNumber: "T-05", createdAt: "2025-05-23T09:00:00Z", updatedAt: "2025-05-23T09:45:00Z" },
+  { id: "o2", orderNumber: "#10235", items: [], subtotal: 3200, tax: 240, discount: 0, total: 3440, paymentMethod: "Card", paymentStatus: "paid", status: "completed", orderType: "Takeaway", customerName: "Kwame Mensah", createdAt: "2025-05-23T09:15:00Z", updatedAt: "2025-05-23T09:30:00Z" },
+  { id: "o3", orderNumber: "#10236", items: [], subtotal: 7800, tax: 585, discount: 500, total: 7885, paymentMethod: "UPI", paymentStatus: "paid", status: "preparing", orderType: "Dine In", tableNumber: "T-03", createdAt: "2025-05-23T10:00:00Z", updatedAt: "2025-05-23T10:05:00Z" },
+  { id: "o4", orderNumber: "#10237", items: [], subtotal: 2500, tax: 188, discount: 0, total: 2688, paymentMethod: "Due", paymentStatus: "due", status: "completed", orderType: "Delivery", customerName: "Fatima Bello", createdAt: "2025-05-23T10:30:00Z", updatedAt: "2025-05-23T11:15:00Z" },
+  { id: "o5", orderNumber: "#10238", items: [], subtotal: 9200, tax: 690, discount: 1000, total: 8890, paymentMethod: "Cash", paymentStatus: "paid", status: "ready", orderType: "Dine In", tableNumber: "T-08", createdAt: "2025-05-23T11:00:00Z", updatedAt: "2025-05-23T11:30:00Z" },
+  { id: "o6", orderNumber: "#10239", items: [], subtotal: 4400, tax: 330, discount: 0, total: 4730, paymentMethod: "Card", paymentStatus: "paid", status: "pending", orderType: "Dine In", tableNumber: "T-02", createdAt: "2025-05-23T11:45:00Z", updatedAt: "2025-05-23T11:45:00Z" },
+  { id: "o7", orderNumber: "#10240", items: [], subtotal: 6100, tax: 458, discount: 0, total: 6558, paymentMethod: "Cash", paymentStatus: "partial", status: "completed", orderType: "Takeaway", customerName: "Chidi Nwosu", createdAt: "2025-05-23T12:00:00Z", updatedAt: "2025-05-23T12:30:00Z" },
+  { id: "o8", orderNumber: "#10241", items: [], subtotal: 1800, tax: 135, discount: 0, total: 1935, paymentMethod: "UPI", paymentStatus: "paid", status: "cancelled", orderType: "Delivery", createdAt: "2025-05-23T12:15:00Z", updatedAt: "2025-05-23T12:20:00Z" },
+  { id: "o9", orderNumber: "#10242", items: [], subtotal: 11500, tax: 863, discount: 1500, total: 10863, paymentMethod: "Card", paymentStatus: "paid", status: "completed", orderType: "Dine In", customerName: "Zainab Ibrahim", tableNumber: "T-07", createdAt: "2025-05-23T13:00:00Z", updatedAt: "2025-05-23T14:00:00Z" },
+  { id: "o10", orderNumber: "#10243", items: [], subtotal: 3600, tax: 270, discount: 0, total: 3870, paymentMethod: "Cash", paymentStatus: "paid", status: "preparing", orderType: "Takeaway", createdAt: "2025-05-23T13:30:00Z", updatedAt: "2025-05-23T13:35:00Z" },
+];
